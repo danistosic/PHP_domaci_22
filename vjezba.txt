@@ -1,0 +1,21 @@
+
+1. Vjezba
+- Napraviti klasu Baza
+- Kada se konstruira klasa Baza, treba napraviti konekciju ka bazi
+- Napraviti klasu korisnika
+- Klasa korisnik treba da naslijedi klasu Baza
+
+2. Vjezba
+- Napraviti funkciju unutar klase "Korisnik" koja se zove register
+  * Prima argument: email, sifra
+  * kada se pozove, napraviti novog korisnika u bazi
+
+3. Vjezba
+- Napravi funkciju koja provjerava da li email vec postoji u bazi
+ * Ako postoji vrati true
+ * Ako ne postoji vrati false
+
+5. Domaci
+- Napraviti funciju "delete" cija je uloga brisanje korisnika iz baze
+- Napraviti funkciju "update" cija je uloga azuriranje email adrese i sifre korisnika
+- Editovati postojecu funkciju tako da sifra koja se unijela u bazi bude enkriptovana koristeci bcrypt

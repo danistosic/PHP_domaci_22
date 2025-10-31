@@ -1,0 +1,12 @@
+- Scope / vidljivost
+
+  * private - moze se pozvati samo unutar te klase!
+    * Mogucnost vece kontrole nad samom varijablom!
+    * Ako nam treba pravimo funkcije koje rade odredjene stvari za nju
+      *GET, SET - getName(), setName()
+       * setName() - ne smije da unese brojeve vec samo slova
+
+  * protected - moze se pozvati unutar te klase ili klasi koju nasljedjuje
+     * Mozemo je pozvati iz klase korisnik jer klasa korisnik nasljedjuje klasu baze
+     * Ne mozemo pozvati iz index.php jer tu nemamo nikakvu klasu koja je nasljedjuje
+  * public - varijabla se moze pozvati odakle god!
